@@ -1038,3 +1038,8 @@ export default function App() {
     </div>
   );
 }
+
+// This tells React to actually draw your code on the screen
+const container = document.getElementById('root');
+const root = ReactDOM.createRoot(container);
+root.render(<ServiceDesk />);
